@@ -12,6 +12,8 @@
 
 LLM Wiki 전반의 검증 방법은 [범용 검증 절차](VALIDATION.md)를, 샘플 재고 API에 적용하는 구체적인 절차는 [Python 재고 API 검증 절차](VALIDATION-python-inventory-api.md)를 참고하세요.
 
+Baseline과 PR 변경부터 knowledge 반영 및 사이트 확인까지의 Skill·Workflow 점검 방법은 [Skill 및 Workflow 검증 가이드](VALIDATION-workflows.md)를 참고하세요.
+
 실제 대상 소스 저장소는 아직 이 프로젝트에 포함되어 있지 않습니다. 따라서 `raw/`와 `knowledge/`의 `_template`은 형식 예시일 뿐 특정 서비스의 동작을 주장하지 않습니다.
 
 ## 로컬에서 검사하고 보기
