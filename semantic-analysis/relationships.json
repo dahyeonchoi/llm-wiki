@@ -1,0 +1,5 @@
+{
+  "schema_version": 1,
+  "description": "Explicitly evidenced relationships between modules, APIs, events, and data models.",
+  "relationships": []
+}

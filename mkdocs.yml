@@ -1,0 +1,18 @@
+site_name: LLM Wiki
+site_description: 코드 근거에 기반한 도메인 지식
+site_dir: site
+docs_dir: wiki-docs
+strict: true
+theme:
+  name: material
+  language: ko
+  features:
+    - navigation.indexes
+    - navigation.sections
+    - navigation.top
+    - search.highlight
+    - search.suggest
+plugins:
+  - search
+not_in_nav: |
+  raw/**
